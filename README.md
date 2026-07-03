@@ -74,13 +74,6 @@ ve ölçülebilir verimlilik artışına dönüştürmeye odaklanıyorum.
 
 ---
 
-## 📊 GitHub İstatistiklerim
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iremaarslan&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&locale=tr" alt="GitHub İstatistikleri"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iremaarslan&layout=compact&hide_border=true&langs_count=8&locale=tr" alt="En Çok Kullanılan Diller"/>
-</p>
-
----
 
 <p align="center"><i>"Veriyi karara, süreci verimliliğe dönüştürmek." 📈</i></p>
