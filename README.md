@@ -69,6 +69,6 @@ Ham veriyi anlamlı içgörülere ve verimlilik artışına dönüştürmeye oda
 ## 📫 İletişim
 
 - 📧 E-posta: **iremaarslan@icloud.com**
-- 💼 LinkedIn: `linkedin.com/in/iremaarslan` *(profil linkini ekle)*
+- 💼 LinkedIn: `https://www.linkedin.com/in/iremaarslan/` *(profil linkini ekle)*
 
 <p align="center"><i>"Veriyi karara, süreci verimliliğe dönüştürmek." 📈</i></p>
